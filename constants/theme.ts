@@ -1,53 +1,59 @@
-/**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
- */
-
-import { Platform } from 'react-native';
-
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
-
-export const Colors = {
-  light: {
-    text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
-  },
-  dark: {
-    text: '#ECEDEE',
-    background: '#151718',
-    tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
-  },
+export const LIGHT = {
+  primary: "#006e2f",
+  primaryContainer: "#22c55e",
+  onPrimaryContainer: "#004b1e",
+  surface: "#f8f9ff",
+  surfaceLow: "#eff4ff",
+  surfaceContainer: "#e5eeff",
+  surfaceHigh: "#dce9ff",
+  surfaceHighest: "#d3e4fe",
+  white: "#ffffff",
+  onSurface: "#0b1c30",
+  onVariant: "#3d4a3d",
+  outline: "#6d7b6c",
+  outlineVariant: "#bccbb9",
+  secondary: "#0051d5",
+  secondaryContainer: "#316bf3",
+  onSecContainer: "#fefcff",
+  onSecFixed: "#00174b",
+  secondaryFixed: "#dbe1ff",
+  tertiary: "#855300",
+  tertiaryContainer: "#ef9900",
+  tertiaryFixed: "#ffddb8",
+  tertiaryFixedDim: "#ffb95f",
+  primaryFixed: "#6bff8f",
+  onPrimaryFixed: "#002109",
+  onTertiaryFixed: "#2a1700",
+  error: "#ba1a1a",
+  errorContainer: "#ffdad6",
+  onErrorContainer: "#93000a",
+  border: "#cbd5e1",
+  surfaceDim: "#cbdbf5",
 };
 
-export const Fonts = Platform.select({
-  ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
-    sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
-    serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
-    rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
-    mono: 'ui-monospace',
-  },
-  default: {
-    sans: 'normal',
-    serif: 'serif',
-    rounded: 'normal',
-    mono: 'monospace',
-  },
-  web: {
-    sans: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
-    serif: "Georgia, 'Times New Roman', serif",
-    rounded: "'SF Pro Rounded', 'Hiragino Maru Gothic ProN', Meiryo, 'MS PGothic', sans-serif",
-    mono: "SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace",
-  },
-});
+export const DARK = {
+  ...LIGHT,
+  surface: "#0b1c30",
+  surfaceLow: "#152640",
+  surfaceContainer: "#1d3150",
+  surfaceHigh: "#223855",
+  surfaceHighest: "#2a4262",
+  white: "#10233a",
+  onSurface: "#e8f0ff",
+  onVariant: "#aabacf",
+  outline: "#8ea0b8",
+  outlineVariant: "#4a5f7a",
+  border: "#2a4262",
+};
+
+export const FONTS = {
+  regular: "NotoSans_400Regular",
+  medium: "NotoSans_500Medium",
+  semiBold: "NotoSans_600SemiBold",
+  bold: "NotoSans_700Bold",
+  display: "Outfit_600SemiBold",
+  displayBold: "Outfit_700Bold",
+  displayBlack: "Outfit_800ExtraBold",
+};
+
+export const R = { sm: 8, md: 12, lg: 16, xl: 28, pill: 999 };

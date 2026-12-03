@@ -1,4 +1,11 @@
-export const questions = [
+export interface Question {
+  id: number;
+  english: string;
+  malayalam: string;
+  options: string[];
+}
+
+export const QUESTIONS: Question[] = [
   {
     id: 1,
     english: "The sun rises in the east",
@@ -1358,3 +1365,20 @@ export const questions = [
     ],
   },
 ];
+
+export const QUESTIONS_PER_LEVEL = 10;
+export const TOTAL_LEVELS = Math.ceil(QUESTIONS.length / QUESTIONS_PER_LEVEL);
+
+export const DEFAULT_USER_DATA = {
+  name: "",
+  totalPlayed: 0,
+  totalWin: 0,
+  totalFail: 0,
+  lastPlayedLevel: 1,
+  unlockedLevel: 1,
+  completedLevels: [] as number[],
+  levelStats: {} as Record<number, { win: number; fail: number }>,
+  resultType: null as "pass" | "fail" | null,
+  streak: 0,
+  darkMode: false,
+};
